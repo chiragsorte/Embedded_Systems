@@ -1,0 +1,30 @@
+Altium Designer Pick and Place Locations
+D:\Altium Projects\5. Intruder Alarm Circuit\Intruder Alarm Circuit\Project Outputs for Intruder Alarm Circuit\Pick Place for Intruder Alarm Circuit.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       01/01/27
+Time:       14:13
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description","Ref-X(mm)","Ref-Y(mm)","Pad-X(mm)","Pad-Y(mm)"
+"UA741","Op Amp","TopLayer","H-08A","24.2500","56.5000","180","FET Operational Amplifier","24.2500","56.5000","26.7900","56.5000"
+"R7","Res1","TopLayer","AXIAL-0.3","38.5000","9.5000","360","Resistor","38.5000","9.5000","34.6900","9.5000"
+"R6","Res1","TopLayer","AXIAL-0.3","41.2500","39.2500","360","Resistor","41.2500","39.2500","37.4400","39.2500"
+"R5","Res1","TopLayer","AXIAL-0.3","76.2500","74.7500","90","Resistor","76.2500","74.7500","76.2500","70.9400"
+"R4","Res1","TopLayer","AXIAL-0.3","28.7500","38.2500","270","Resistor","28.7500","38.2500","28.7500","42.0600"
+"R3","Res1","TopLayer","AXIAL-0.3","58.7500","20.7500","270","Resistor","58.7500","20.7500","58.7500","24.5600"
+"R2","Res1","TopLayer","AXIAL-0.3","70.0000","20.7500","90","Resistor","70.0000","20.7500","70.0000","16.9400"
+"R1","Res1","TopLayer","AXIAL-0.3","7.2500","53.0000","90","Resistor","7.2500","53.0000","7.2500","49.1900"
+"Q2","BC157","TopLayer","TO-226-AA","21.7300","92.2500","270","NPN Bipolar Transistor","21.7300","92.2500","20.4600","92.2500"
+"Q1","SL100","TopLayer","TO-226-AA","83.2500","93.5000","180","NPN Bipolar Transistor","83.2500","93.5000","83.2500","94.7700"
+"Pot","RPot","TopLayer","VR5","11.5400","34.2500","180","Potentiometer","11.5400","34.2500","14.0800","34.2500"
+"LED1","LED1","TopLayer","LED-1","89.2500","20.5000","180","Typical RED GaAs LED","89.2500","20.5000","89.2500","19.2300"
+"LDR","LDR","TopLayer","AXIAL-0.3","31.0000","75.5000","270","Resistor","31.0000","75.5000","31.0000","79.3100"
+"IC1","NE555","TopLayer","NE555-P2.54mm-10.92mmx8.26mm-PDIP-8N_-_duplicate","53.7500","50.4400","360","","57.7500","54.2500","57.7500","54.2500"
+"C2","Cap Pol1","TopLayer","RB7.6-15","24.2500","22.0000","360","Polarized Capacitor (Radial)","24.2500","22.0000","28.0600","22.0000"
+"C1","Cap Pol1","TopLayer","RB7.6-15","53.2500","79.7500","180","Polarized Capacitor (Radial)","53.2500","79.7500","49.4400","79.7500"
+"Buzzer","Speaker","TopLayer","PIN2","90.0000","48.0200","270","Loudspeaker","90.0000","49.2900","90.0000","49.2900"
