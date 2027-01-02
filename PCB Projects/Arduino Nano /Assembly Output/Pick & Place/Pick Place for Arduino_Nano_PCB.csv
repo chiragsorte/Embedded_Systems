@@ -1,0 +1,45 @@
+Altium Designer Pick and Place Locations
+D:\Altium Projects\4. Arduino Nano Project\Arduino_Nano\Project Outputs for Arduino_Nano\Pick Place for Arduino_Nano_PCB.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       02/01/27
+Time:       15:12
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description","Ref-X(mil)","Ref-Y(mil)","Pad-X(mil)","Pad-Y(mil)"
+"HEAD15-N0SS","15_Pin_Header","BottomLayer","HEAD15-NOSS","494.173","2210.000","180","","-20.000","2910.000","108.346","2910.000"
+"Y1","XTAL","TopLayer","R38","680.000","1550.000","315","Crystal Oscillator","680.000","1550.000","723.150","1593.150"
+"W1","SW-SPST","BottomLayer","SPST-2","845.000","1045.000","270","Single-Pole, Single-Throw Switch","845.000","1045.000","845.000","1145.000"
+"USB","USB","BottomLayer","FT232RL","499.370","611.732","90","","296.614","507.402","678.504","470.000"
+"U1","ATMEGA168-20AU","TopLayer","ATMEGA168-20AU","488.846","1876.117","45","","476.318","1668.718","264.744","1830.184"
+"SW1","SW-PB","TopLayer","SPST-2","490.000","2445.000","90","Switch","490.000","2445.000","490.000","2345.000"
+"RP2D","Res6","TopLayer","Resistor","685.000","2215.000","180","Resistor","685.000","2215.000","724.370","2215.000"
+"RP2C","Res7","TopLayer","Resistor","685.000","2330.000","180","Resistor","685.000","2330.000","724.370","2330.000"
+"RP2B","Res5","TopLayer","Resistor","685.000","2455.000","180","Resistor","685.000","2455.000","724.370","2455.000"
+"RP2A","Res1","TopLayer","Resistor","685.000","2580.000","180","Resistor","685.000","2580.000","724.370","2580.000"
+"RP1D","Res1","TopLayer","Resistor","260.000","2220.000","180","Resistor","260.000","2220.000","299.370","2220.000"
+"RP1C","Res4","TopLayer","Resistor","265.000","2345.000","180","Resistor","265.000","2345.000","304.370","2345.000"
+"RP1B","Res3","TopLayer","Resistor","265.000","2480.000","180","Resistor","265.000","2480.000","304.370","2480.000"
+"RP1A","Res1","TopLayer","Resistor","270.000","2610.000","180","Resistor","270.000","2610.000","309.370","2610.000"
+"RED_RX","LED1","TopLayer","LED-1","185.000","125.000","90","Typical RED GaAs LED","185.000","125.000","135.000","125.000"
+"L_AMBER","LED3","TopLayer","3.5X2.8X1.9","700.000","2790.000","180","Typical BLUE SiC LED","700.000","2790.000","759.056","2790.000"
+"J4","Mini-USB-B","BottomLayer","Mini_USB_B","496.732","236.142","180","","638.464","25.512","559.724","352.284"
+"ICSP","ICSP","TopLayer","ICSP","490.000","3015.000","90","","390.000","2965.000","390.000","2965.000"
+"GREEN_TX","LED2","TopLayer","3.2X1.6X1.1","795.000","161.102","90","Typical RED, GREEN, YELLOW, AMBER GaAs LED","795.000","161.102","795.000","92.204"
+"D1","D Schottky","BottomLayer","SMB","680.000","990.000","90","Schottky Diode","680.000","990.000","680.000","901.418"
+"C10","Cap Pol1","BottomLayer","Capacitor","780.000","433.937","90","Polarized Capacitor (Radial)","780.000","430.000","780.000","390.630"
+"C9","Cap","TopLayer","Capacitor","555.000","1108.937","90","Capacitor","555.000","1105.000","555.000","1065.630"
+"C8","Cap Pol1","BottomLayer","Capacitor","785.000","666.693","90","Polarized Capacitor (Radial)","785.000","662.756","785.000","623.386"
+"C7","Cap","TopLayer","Capacitor","195.000","668.937","90","Capacitor","195.000","665.000","195.000","625.630"
+"C6","Cap","TopLayer","Capacitor","558.937","1315.000","0","Capacitor","555.000","1315.000","515.630","1315.000"
+"C5","Cap","TopLayer","Capacitor","292.216","1592.784","135","Capacitor","295.000","1590.000","322.838","1562.162"
+"C4","Cap","TopLayer","Capacitor","290.000","1326.693","90","Capacitor","290.000","1322.756","290.000","1283.386"
+"C2","Cap Pol1","BottomLayer","Capacitor","190.000","448.937","90","Polarized Capacitor (Radial)","190.000","445.000","190.000","405.630"
+"C1","Cap","TopLayer","Capacitor","720.000","1308.937","90","Capacitor","720.000","1305.000","720.000","1265.630"
+"Blue","LED3","TopLayer","3.5X2.8X1.9","310.000","2785.000","180","Typical BLUE SiC LED","310.000","2785.000","369.056","2785.000"
+"3","Cap","BottomLayer","Capacitor","395.000","1323.937","90","Capacitor","395.000","1320.000","395.000","1280.630"
+"2","+5V Reg","BottomLayer","+5V_Reg","331.063","990.000","90","","331.063","990.000","214.922","891.574"
